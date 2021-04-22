@@ -17,7 +17,7 @@ As a logged-in customer, I want to be able to:
 * [x] no one should be able to edit my cart except me 
 
 As an administrator, I want to be able to: 
-* [ ] have validated data to ensure reliability 
+* [x] have validated data to ensure reliability 
 * [ ] have full rights to make backend requests to add, edit, and remove products
 * [ ] view user information
 
