@@ -14,7 +14,7 @@ As a customer/visitor, I want to be able to:
 
 As a logged-in customer, I want to be able to: 
 * [x] have a persistent cart so I can revisit and pick up where I left off
-* [ ] no one should be able to edit my cart except me 
+* [x] no one should be able to edit my cart except me 
 
 As an administrator, I want to be able to: 
 * [ ] have validated data to ensure reliability 
