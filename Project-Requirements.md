@@ -18,8 +18,8 @@ As a logged-in customer, I want to be able to:
 
 As an administrator, I want to be able to: 
 * [x] have validated data to ensure reliability 
-* [ ] have full rights to make backend requests to add, edit, and remove products
-* [ ] view user information
+* [x] have full rights to make backend requests to add, edit, and remove products
+* [x] view user information
 
 As an engineer, I want to: 
 * [x] have a well-seeded database so that I am able to simulate a number of different scenarios for the user stories below
