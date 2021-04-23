@@ -5,8 +5,8 @@ As a customer/visitor, I want to be able to:
 * [x] view all available products so I can pick from a variety
 * [x] view a single product so I can see more details 
 * [x] add a product to my cart so I can collect my desired products in one place 
-* [ ] edit my cart if I change my mind
-* [ ] change the quantity of a product in my cart
+* [x] edit my cart if I change my mind
+* [x] change the quantity of a product in my cart
 * [x] remove a product in my cart
 * [ ] no one else should be able to edit my cart except me
 * [ ] "checkout" the items in my cart so i can purchase my desired goods 
