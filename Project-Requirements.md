@@ -9,7 +9,7 @@ As a customer/visitor, I want to be able to:
 * [x] change the quantity of a product in my cart
 * [x] remove a product in my cart
 * [x] no one else should be able to edit my cart except me
-* [ ] "checkout" the items in my cart so i can purchase my desired goods 
+* [x] "checkout" the items in my cart so i can purchase my desired goods 
 * [x] create an account so I can have a logged in experience 
 
 As a logged-in customer, I want to be able to: 
